@@ -1,0 +1,1 @@
+Built by Lexifina's cocaselaw scripts: fetch.py reads the Corte Constitucional's register of sentencias on datos.gov.co (v2k4-2t8s) and downloads the relatoría texts (Hugging Face parquet); build.py writes one file and one commit per sentencia in decision-date order and leaves out protected cases.
